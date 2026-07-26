@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Autoriser localhost (port 8719) pour le callback OAuth -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+    <!-- HTTPS uniquement pour Box -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">api.box.com</domain>
+        <domain includeSubdomains="true">upload.box.com</domain>
+        <domain includeSubdomains="true">account.box.com</domain>
+    </domain-config>
+</network-security-config>

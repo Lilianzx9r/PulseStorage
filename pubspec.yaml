@@ -1,0 +1,49 @@
+name: pulse_storage
+description: PulseStorage — Explorateur Box.com chiffré
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP
+  dio: ^5.4.0
+
+  # Auth OAuth2 — navigateur externe + serveur HTTP local (toutes plateformes)
+  url_launcher: ^6.2.5
+  shelf: ^1.4.1
+
+  # Stockage sécurisé
+  flutter_secure_storage: ^9.0.0
+
+  # Base de données multiplateforme
+  sqflite_common_ffi: ^2.3.3
+  path_provider: ^2.1.2
+  path: ^1.9.0
+
+  # State management
+  flutter_riverpod: ^2.4.10
+
+  # File picker
+  file_picker: ^8.0.3
+
+  # Chiffrement
+  crypto: ^3.0.3
+
+  # Ouverture de fichiers
+  open_filex: ^4.3.4
+
+  intl: ^0.19.0
+  clipboard: ^0.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
